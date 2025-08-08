@@ -1,0 +1,33 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# ASP.NET secrets
+secrets.json
+
+# Logs
+*.log
+
+# Publish output
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Rider/JetBrains IDE files
+.idea/
+*.sln.iml
+
+# Node modules (if using npm/yarn for frontend)
+node_modules/

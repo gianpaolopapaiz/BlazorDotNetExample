@@ -1,0 +1,54 @@
+@page "/transactions"
+@using Blazor.Services
+@using System.Globalization
+@rendermode InteractiveServer
+@inject Counterable Counterable;
+
+<PageTitle>Transactions</PageTitle>
+
+<h1>Transactions</h1>
+
+<p>Counter:</p>
+
+<p>@Counterable.Counter</p>
+
+<MudStack
+    Row="true"
+    Justify="Justify.Center"
+    AlignItems="AlignItems.Center"
+    Spacing="2"
+>
+    <MudButton 
+        Variant="Variant.Filled" 
+        Color="Color.Primary"
+        @onclick="Counterable.IncrementCounter"
+    >
+        Increment
+    </MudButton>
+    <MudButton 
+        Variant="Variant.Filled" 
+        Color="Color.Secondary"
+        @onclick="Counterable.DecrementCounter"
+    >
+        Decrement
+    </MudButton>
+    <MudButton 
+        Variant="Variant.Filled" 
+        Color="Color.Success"
+        @onclick="Counterable.Reset"
+    >
+        Reset
+    </MudButton>
+</MudStack>
+
+<div>
+    @foreach (var number in numbers)
+    {
+        <li>Item: @number</li>
+    }
+</div>
+
+@code {
+    private string hello = "hello";
+    private int[] numbers = [1,2,3];
+}
